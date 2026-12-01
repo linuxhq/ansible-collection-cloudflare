@@ -1,6 +1,6 @@
 ansible>=14.4.0,<15
 ansible-lint==26.11.0
-antsibull-changelog==0.36.0
+antsibull-changelog==0.38.0
 black==26.5.1
 blank-line-after-blocks==0.1.4
 cloudflare>=5.10.0,<6
