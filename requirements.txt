@@ -1,7 +1,7 @@
 ansible>=15.0.0,<16
 ansible-lint==26.11.1
 antsibull-changelog==0.38.0
-black==26.5.1
+black==26.10.1
 blank-line-after-blocks==0.1.4
 cloudflare>=5.10.0,<6
 isort==9.0.2
