@@ -1,4 +1,4 @@
-ansible>=15.0.0,<16
+ansible>=15.1.0,<16
 ansible-lint==26.11.1
 antsibull-changelog==0.38.0
 black==26.10.1
